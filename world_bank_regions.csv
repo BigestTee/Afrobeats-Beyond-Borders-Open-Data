@@ -1,0 +1,218 @@
+economy_iso3,economy_iso2,economy,region,source_url
+ABW,AW,Aruba,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+AFG,AF,Afghanistan,"Middle East, North Africa, Afghanistan & Pakistan",https://api.worldbank.org/v2/country?format=json&per_page=400
+AGO,AO,Angola,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+ALB,AL,Albania,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+AND,AD,Andorra,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+ARE,AE,United Arab Emirates,"Middle East, North Africa, Afghanistan & Pakistan",https://api.worldbank.org/v2/country?format=json&per_page=400
+ARG,AR,Argentina,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+ARM,AM,Armenia,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+ASM,AS,American Samoa,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+ATG,AG,Antigua and Barbuda,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+AUS,AU,Australia,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+AUT,AT,Austria,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+AZE,AZ,Azerbaijan,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+BDI,BI,Burundi,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+BEL,BE,Belgium,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+BEN,BJ,Benin,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+BFA,BF,Burkina Faso,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+BGD,BD,Bangladesh,South Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+BGR,BG,Bulgaria,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+BHR,BH,Bahrain,"Middle East, North Africa, Afghanistan & Pakistan",https://api.worldbank.org/v2/country?format=json&per_page=400
+BHS,BS,"Bahamas, The",Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+BIH,BA,Bosnia and Herzegovina,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+BLR,BY,Belarus,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+BLZ,BZ,Belize,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+BMU,BM,Bermuda,North America,https://api.worldbank.org/v2/country?format=json&per_page=400
+BOL,BO,Bolivia,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+BRA,BR,Brazil,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+BRB,BB,Barbados,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+BRN,BN,Brunei Darussalam,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+BTN,BT,Bhutan,South Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+BWA,BW,Botswana,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+CAF,CF,Central African Republic,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+CAN,CA,Canada,North America,https://api.worldbank.org/v2/country?format=json&per_page=400
+CHE,CH,Switzerland,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+CHI,JG,Channel Islands,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+CHL,CL,Chile,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+CHN,CN,China,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+CIV,CI,Cote d'Ivoire,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+CMR,CM,Cameroon,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+COD,CD,"Congo, Dem. Rep.",Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+COG,CG,"Congo, Rep.",Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+COL,CO,Colombia,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+COM,KM,Comoros,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+CPV,CV,Cabo Verde,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+CRI,CR,Costa Rica,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+CUB,CU,Cuba,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+CUW,CW,Curacao,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+CYM,KY,Cayman Islands,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+CYP,CY,Cyprus,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+CZE,CZ,Czechia,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+DEU,DE,Germany,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+DJI,DJ,Djibouti,"Middle East, North Africa, Afghanistan & Pakistan",https://api.worldbank.org/v2/country?format=json&per_page=400
+DMA,DM,Dominica,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+DNK,DK,Denmark,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+DOM,DO,Dominican Republic,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+DZA,DZ,Algeria,"Middle East, North Africa, Afghanistan & Pakistan",https://api.worldbank.org/v2/country?format=json&per_page=400
+ECU,EC,Ecuador,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+EGY,EG,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan",https://api.worldbank.org/v2/country?format=json&per_page=400
+ERI,ER,Eritrea,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+ESP,ES,Spain,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+EST,EE,Estonia,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+ETH,ET,Ethiopia,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+FIN,FI,Finland,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+FJI,FJ,Fiji,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+FRA,FR,France,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+FRO,FO,Faroe Islands,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+FSM,FM,"Micronesia, Fed. Sts.",East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+GAB,GA,Gabon,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+GBR,GB,United Kingdom,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+GEO,GE,Georgia,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+GHA,GH,Ghana,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+GIB,GI,Gibraltar,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+GIN,GN,Guinea,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+GMB,GM,"Gambia, The",Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+GNB,GW,Guinea-Bissau,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+GNQ,GQ,Equatorial Guinea,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+GRC,GR,Greece,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+GRD,GD,Grenada,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+GRL,GL,Greenland,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+GTM,GT,Guatemala,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+GUM,GU,Guam,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+GUY,GY,Guyana,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+HKG,HK,"Hong Kong SAR, China",East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+HND,HN,Honduras,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+HRV,HR,Croatia,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+HTI,HT,Haiti,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+HUN,HU,Hungary,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+IDN,ID,Indonesia,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+IMN,IM,Isle of Man,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+IND,IN,India,South Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+IRL,IE,Ireland,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+IRN,IR,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan",https://api.worldbank.org/v2/country?format=json&per_page=400
+IRQ,IQ,Iraq,"Middle East, North Africa, Afghanistan & Pakistan",https://api.worldbank.org/v2/country?format=json&per_page=400
+ISL,IS,Iceland,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+ISR,IL,Israel,"Middle East, North Africa, Afghanistan & Pakistan",https://api.worldbank.org/v2/country?format=json&per_page=400
+ITA,IT,Italy,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+JAM,JM,Jamaica,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+JOR,JO,Jordan,"Middle East, North Africa, Afghanistan & Pakistan",https://api.worldbank.org/v2/country?format=json&per_page=400
+JPN,JP,Japan,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+KAZ,KZ,Kazakhstan,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+KEN,KE,Kenya,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+KGZ,KG,Kyrgyz Republic,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+KHM,KH,Cambodia,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+KIR,KI,Kiribati,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+KNA,KN,St. Kitts and Nevis,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+KOR,KR,"Korea, Rep.",East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+KWT,KW,Kuwait,"Middle East, North Africa, Afghanistan & Pakistan",https://api.worldbank.org/v2/country?format=json&per_page=400
+LAO,LA,Lao PDR,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+LBN,LB,Lebanon,"Middle East, North Africa, Afghanistan & Pakistan",https://api.worldbank.org/v2/country?format=json&per_page=400
+LBR,LR,Liberia,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+LBY,LY,Libya,"Middle East, North Africa, Afghanistan & Pakistan",https://api.worldbank.org/v2/country?format=json&per_page=400
+LCA,LC,St. Lucia,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+LIE,LI,Liechtenstein,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+LKA,LK,Sri Lanka,South Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+LSO,LS,Lesotho,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+LTU,LT,Lithuania,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+LUX,LU,Luxembourg,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+LVA,LV,Latvia,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+MAC,MO,"Macao SAR, China",East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+MAF,MF,St. Martin (French part),Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+MAR,MA,Morocco,"Middle East, North Africa, Afghanistan & Pakistan",https://api.worldbank.org/v2/country?format=json&per_page=400
+MCO,MC,Monaco,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+MDA,MD,Moldova,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+MDG,MG,Madagascar,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+MDV,MV,Maldives,South Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+MEX,MX,Mexico,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+MHL,MH,Marshall Islands,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+MKD,MK,North Macedonia,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+MLI,ML,Mali,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+MLT,MT,Malta,"Middle East, North Africa, Afghanistan & Pakistan",https://api.worldbank.org/v2/country?format=json&per_page=400
+MMR,MM,Myanmar,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+MNE,ME,Montenegro,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+MNG,MN,Mongolia,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+MNP,MP,Northern Mariana Islands,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+MOZ,MZ,Mozambique,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+MRT,MR,Mauritania,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+MUS,MU,Mauritius,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+MWI,MW,Malawi,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+MYS,MY,Malaysia,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+NAM,NA,Namibia,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+NCL,NC,New Caledonia,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+NER,NE,Niger,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+NGA,NG,Nigeria,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+NIC,NI,Nicaragua,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+NLD,NL,Netherlands,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+NOR,NO,Norway,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+NPL,NP,Nepal,South Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+NRU,NR,Naoero,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+NZL,NZ,New Zealand,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+OMN,OM,Oman,"Middle East, North Africa, Afghanistan & Pakistan",https://api.worldbank.org/v2/country?format=json&per_page=400
+PAK,PK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",https://api.worldbank.org/v2/country?format=json&per_page=400
+PAN,PA,Panama,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+PER,PE,Peru,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+PHL,PH,Philippines,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+PLW,PW,Palau,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+PNG,PG,Papua New Guinea,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+POL,PL,Poland,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+PRI,PR,Puerto Rico (US),Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+PRK,KP,"Korea, Dem. People's Rep.",East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+PRT,PT,Portugal,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+PRY,PY,Paraguay,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+PSE,PS,West Bank and Gaza,"Middle East, North Africa, Afghanistan & Pakistan",https://api.worldbank.org/v2/country?format=json&per_page=400
+PYF,PF,French Polynesia,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+QAT,QA,Qatar,"Middle East, North Africa, Afghanistan & Pakistan",https://api.worldbank.org/v2/country?format=json&per_page=400
+ROU,RO,Romania,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+RUS,RU,Russian Federation,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+RWA,RW,Rwanda,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+SAU,SA,Saudi Arabia,"Middle East, North Africa, Afghanistan & Pakistan",https://api.worldbank.org/v2/country?format=json&per_page=400
+SDN,SD,Sudan,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+SEN,SN,Senegal,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+SGP,SG,Singapore,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+SLB,SB,Solomon Islands,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+SLE,SL,Sierra Leone,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+SLV,SV,El Salvador,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+SMR,SM,San Marino,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+SOM,SO,"Somalia, Fed. Rep.",Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+SRB,RS,Serbia,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+SSD,SS,South Sudan,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+STP,ST,Sao Tome and Principe,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+SUR,SR,Suriname,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+SVK,SK,Slovak Republic,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+SVN,SI,Slovenia,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+SWE,SE,Sweden,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+SWZ,SZ,Eswatini,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+SXM,SX,Sint Maarten (Dutch part),Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+SYC,SC,Seychelles,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+SYR,SY,Syrian Arab Republic,"Middle East, North Africa, Afghanistan & Pakistan",https://api.worldbank.org/v2/country?format=json&per_page=400
+TCA,TC,Turks and Caicos Islands,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+TCD,TD,Chad,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+TGO,TG,Togo,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+THA,TH,Thailand,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+TJK,TJ,Tajikistan,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+TKM,TM,Turkmenistan,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+TLS,TL,Timor-Leste,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+TON,TO,Tonga,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+TTO,TT,Trinidad and Tobago,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+TUN,TN,Tunisia,"Middle East, North Africa, Afghanistan & Pakistan",https://api.worldbank.org/v2/country?format=json&per_page=400
+TUR,TR,Turkiye,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+TUV,TV,Tuvalu,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+TZA,TZ,Tanzania,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+UGA,UG,Uganda,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+UKR,UA,Ukraine,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+URY,UY,Uruguay,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+USA,US,United States,North America,https://api.worldbank.org/v2/country?format=json&per_page=400
+UZB,UZ,Uzbekistan,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+VCT,VC,St. Vincent and the Grenadines,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+VEN,VE,"Venezuela, RB",Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+VGB,VG,British Virgin Islands,Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+VIR,VI,Virgin Islands (U.S.),Latin America & Caribbean ,https://api.worldbank.org/v2/country?format=json&per_page=400
+VNM,VN,Viet Nam,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+VUT,VU,Vanuatu,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+WSM,WS,Samoa,East Asia & Pacific,https://api.worldbank.org/v2/country?format=json&per_page=400
+XKX,XK,Kosovo,Europe & Central Asia,https://api.worldbank.org/v2/country?format=json&per_page=400
+YEM,YE,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan",https://api.worldbank.org/v2/country?format=json&per_page=400
+ZAF,ZA,South Africa,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+ZMB,ZM,Zambia,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400
+ZWE,ZW,Zimbabwe,Sub-Saharan Africa ,https://api.worldbank.org/v2/country?format=json&per_page=400

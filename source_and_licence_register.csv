@@ -1,0 +1,26 @@
+dataset,rows,columns,start,end,artists,missing_cells,source,licence,licence_url
+artists.csv,30,8,,,30,8,Wikidata and MusicBrainz,CC0 core fields,https://musicbrainz.org/doc/About/Data_License
+artist_listening_totals.csv,30,8,2026-12-12,2026-12-12,30,0,ListenBrainz,CC0,https://listenbrainz.org/data/
+track_listening_totals.csv,4319,14,2005,2026-12-11,30,2685,MusicBrainz and ListenBrainz,CC0 core fields and listen counts,https://listenbrainz.org/data/
+historical_listening.csv,5798,9,2024-01-01,2026-12-11,30,5392,Verified ListenBrainz incremental archive samples,CC0,https://listenbrainz.org/data/
+monthly_artist_performance.csv,581,7,2024-01-01,2026-12-01,30,0,Verified ListenBrainz incremental archive samples,CC0,https://listenbrainz.org/data/
+artist_catalogue.csv,4319,8,2005,2026-12-11,30,75,MusicBrainz,CC0 core fields,https://musicbrainz.org/doc/About/Data_License
+artist_releases.csv,1791,10,2006-12-07,2026-12-11,30,645,MusicBrainz,CC0 core fields,https://musicbrainz.org/doc/About/Data_License
+artist_collaborations.csv,2329,8,2005,2026-12-11,29,33,MusicBrainz,CC0 core artist credits,https://musicbrainz.org/doc/About/Data_License
+international_events.csv,67,13,2016-02-12,2026-07-04,11,6,MusicBrainz,CC0 core event and place fields,https://musicbrainz.org/doc/About/Data_License
+market_event_counts.csv,6,4,,,,0,MusicBrainz,"Derived from CC0 event, area and relationship fields",https://musicbrainz.org/doc/About/Data_License
+daily_artist_performance.csv,2778,7,2024-01-01,2026-12-11,30,0,ListenBrainz sampled archives,CC0,https://listenbrainz.org/data/
+annual_artist_performance.csv,85,7,2024,2026,30,0,ListenBrainz sampled archives,CC0,https://listenbrainz.org/data/
+history_export_coverage.csv,3,11,2026-12-10,2026-12-12,,0,MetaBrainz incremental archives,CC0 source data,https://listenbrainz.org/data/
+pagination_coverage.csv,30,7,,,30,0,MusicBrainz browse endpoints,CC0 core metadata,https://musicbrainz.org/doc/About/Data_License
+track_sample_consistency.csv,301,7,,,26,0,ListenBrainz sampled archives,CC0,https://listenbrainz.org/data/
+reported_event_evidence.csv,18,10,2023,2025-07-09,13,0,"Venues, festival programmes and press reports",Individually attributed facts in original wording,
+industry_gross_output.csv,6,6,2018,2023,,0,U.S. Bureau of Economic Analysis,U.S. federal government statistics,https://www.bea.gov/sites/default/files/2025-03/acpsa0425.pdf#page=14
+industry_revenue.csv,2,6,2024,2025,,0,RIAA year-end 2025,Two attributed figures; source report has no verified open licence,https://www.riaa.com/wp-content/uploads/2026/03/RIAA-Year-End-Revenue-2025.pdf#page=2
+collection_coverage.csv,30,4,,,30,13,MusicBrainz Phase 1 checkpoint,CC0 core data,https://musicbrainz.org/doc/About/Data_License
+world_bank_regions.csv,217,5,,,,1,World Bank economy metadata,CC BY 4.0 with World Bank additional and source-specific terms,https://data.worldbank.org/summary-terms-of-use
+country_market_indicators.csv,1302,7,2024,2025,,290,World Bank WDI,CC BY 4.0 with World Bank additional and source-specific terms,https://data.worldbank.org/summary-terms-of-use
+artist_pageviews.csv,153235,8,2024-01-01,2026-12-10,30,147854,Wikimedia Foundation Analytics API,CC0,https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/documentation/access-policy.html
+commercial_evidence.csv,29,6,2019-05-02,2025-07-09,17,4,"Venues, festival programmes, labels, publishers, brands and press reports",Individually attributed public facts in original wording,
+licensed_image_inventory.csv,30,6,,,,0,Wikimedia Commons and Pexels,File-level terms recorded per row,
+popularity_comparison.csv,30,13,2026-12-12,2026-12-12,30,0,ListenBrainz and Wikimedia,CC0 derived from source counts,https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/documentation/access-policy.html

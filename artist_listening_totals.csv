@@ -1,0 +1,31 @@
+artist,artist_mbid,listens,unique_listeners,scope,retrieved_date,source_url,cohort_rank
+Wizkid,efc5d365-a448-4e2f-9b5f-4a7c84be725c,628902,11626,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,1
+Burna Boy,78a19169-ac75-4868-b504-7e2e073118e0,179345,10030,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,2
+Tyla,45425c84-9092-4e2c-b732-e1d0280b580a,130481,6987,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,3
+Rema,720c46ba-a0e4-4b58-aee2-3bd70c70901f,128939,8780,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,4
+Asake,2b37ba5e-2162-46ca-bbad-f076f6a333bd,119633,2348,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,5
+Tems,5b2a8faa-ffee-4706-a1a8-58f109bc8ca2,118570,7752,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,6
+GIMS,b2fbd053-4380-412c-95d2-35c6da8f1011,95739,4658,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,7
+Davido,a9ae7d4b-10f0-4da8-8b8c-21722a074a54,59455,3332,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,8
+Aya Nakamura,cf580d82-3f3e-4b86-8874-7e0fbe794f01,56301,3598,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,9
+Ayra Starr,c4ac4b97-2eac-46f6-85ae-f916c93847e4,55257,4590,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,10
+Fireboy DML,4d09a017-4e09-47a7-b274-a7e0767ac4e0,44521,3773,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,11
+Omah Lay,b63bd4fd-2050-4c92-a237-576f6f6c97cb,42192,2917,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,12
+CKay,eb1febcf-9902-4962-9dc4-8fe4d7fc25b4,41917,4352,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,13
+Mr Eazi,72adb13a-800e-44b5-9aef-5c7d8cb6a2d7,36967,3608,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,14
+Adekunle Gold,7ff6bc8e-f614-40ec-8d77-84679cc5e2fc,21057,1548,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,15
+Victony,7013c772-2236-42f3-8590-2e2292d2ca5e,18979,1308,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,16
+Yemi Alade,14ed2fab-d941-4b56-a06f-fa1cc93c23d6,18035,1664,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,17
+Kizz Daniel,c203e6dc-3f1e-4783-afc3-d0274b0e23ee,17354,1008,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,18
+Olamide,ba800215-62c3-4fbf-93e9-8008186af81d,15522,1345,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,19
+BNXN,0707594a-f793-4255-9708-4d73484581e9,14502,1241,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,20
+Tiwa Savage,9d9f7ce8-e1cf-4413-b2c9-b90b69bc17f6,13899,1635,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,21
+Ruger,cd96060d-6f88-47e7-a3d5-085eab37e80f,11926,701,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,22
+Oxlade,4f96e4cc-d306-4ac3-89bf-c6d5fb8cc363,11048,1453,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,23
+Joeboy,719feeff-47ab-482b-8101-859cac49776b,9640,978,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,24
+Lojay,226d3bc2-18c8-4220-b762-4294873977dd,8652,939,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,25
+Pheelz,41e6febf-2ce1-4f8c-b4e6-7b6c9d5fcd32,6853,956,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,26
+Seyi Vibez,98db0c4a-4c14-4a48-bf7d-5705b55ffa49,4824,557,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,27
+Shallipopi,faea091e-7b38-471f-b5a2-68ba6929cdaa,4203,582,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,28
+Tekno,69589622-f38a-442f-bd97-57d733b2b201,2842,333,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,29
+DopeNation,0399c76e-5fde-44f6-8d76-a643623b9cee,256,48,All-time API snapshot,2026-12-12,https://api.listenbrainz.org/1/popularity/artist,30

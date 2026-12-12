@@ -1,0 +1,200 @@
+dataset,field,definition,dtype,missing_values,source,licence
+artists.csv,artist,Artist as collected or calculated for this table.,str,0,Wikidata and MusicBrainz,CC0 core fields
+artists.csv,wikidata_id,Wikidata id as collected or calculated for this table.,str,0,Wikidata and MusicBrainz,CC0 core fields
+artists.csv,wikipedia_title,Wikipedia title as collected or calculated for this table.,str,0,Wikidata and MusicBrainz,CC0 core fields
+artists.csv,identity_description,Identity description as collected or calculated for this table.,str,0,Wikidata and MusicBrainz,CC0 core fields
+artists.csv,artist_mbid,Canonical or cross-referenced MusicBrainz artist UUID.,str,0,Wikidata and MusicBrainz,CC0 core fields
+artists.csv,status,Status as collected or calculated for this table.,str,0,Wikidata and MusicBrainz,CC0 core fields
+artists.csv,source_url,Source endpoint or public record supporting the row.,str,0,Wikidata and MusicBrainz,CC0 core fields
+artists.csv,origin_code,"MusicBrainz artist country field, not a listener country.",str,8,Wikidata and MusicBrainz,CC0 core fields
+artist_listening_totals.csv,artist,Artist as collected or calculated for this table.,str,0,ListenBrainz,CC0
+artist_listening_totals.csv,artist_mbid,Canonical or cross-referenced MusicBrainz artist UUID.,str,0,ListenBrainz,CC0
+artist_listening_totals.csv,listens,Submitted ListenBrainz play events under the stated scope.,int64,0,ListenBrainz,CC0
+artist_listening_totals.csv,unique_listeners,Distinct ListenBrainz users within this row's scope. Counts cannot be added across rows.,int64,0,ListenBrainz,CC0
+artist_listening_totals.csv,scope,Scope as collected or calculated for this table.,str,0,ListenBrainz,CC0
+artist_listening_totals.csv,retrieved_date,Retrieved date as collected or calculated for this table.,str,0,ListenBrainz,CC0
+artist_listening_totals.csv,source_url,Source endpoint or public record supporting the row.,str,0,ListenBrainz,CC0
+artist_listening_totals.csv,cohort_rank,Cohort rank as collected or calculated for this table.,int64,0,ListenBrainz,CC0
+track_listening_totals.csv,artist,Artist as collected or calculated for this table.,str,0,MusicBrainz and ListenBrainz,CC0 core fields and listen counts
+track_listening_totals.csv,artist_mbid,Canonical or cross-referenced MusicBrainz artist UUID.,str,0,MusicBrainz and ListenBrainz,CC0 core fields and listen counts
+track_listening_totals.csv,recording_mbid,"MusicBrainz recording UUID, blank when absent from the historical submission.",str,0,MusicBrainz and ListenBrainz,CC0 core fields and listen counts
+track_listening_totals.csv,title,Title as collected or calculated for this table.,str,0,MusicBrainz and ListenBrainz,CC0 core fields and listen counts
+track_listening_totals.csv,first_release_date,Earliest release date supplied by MusicBrainz. Year-only dates are retained.,str,75,MusicBrainz and ListenBrainz,CC0 core fields and listen counts
+track_listening_totals.csv,credit,Credit as collected or calculated for this table.,str,0,MusicBrainz and ListenBrainz,CC0 core fields and listen counts
+track_listening_totals.csv,credit_mbids,Credit mbids as collected or calculated for this table.,str,0,MusicBrainz and ListenBrainz,CC0 core fields and listen counts
+track_listening_totals.csv,source_url,Source endpoint or public record supporting the row.,str,0,MusicBrainz and ListenBrainz,CC0 core fields and listen counts
+track_listening_totals.csv,listens,Submitted ListenBrainz play events under the stated scope.,float64,870,MusicBrainz and ListenBrainz,CC0 core fields and listen counts
+track_listening_totals.csv,unique_listeners,Distinct ListenBrainz users within this row's scope. Counts cannot be added across rows.,float64,870,MusicBrainz and ListenBrainz,CC0 core fields and listen counts
+track_listening_totals.csv,retrieved_date,Retrieved date as collected or calculated for this table.,str,0,MusicBrainz and ListenBrainz,CC0 core fields and listen counts
+track_listening_totals.csv,scope,Scope as collected or calculated for this table.,str,0,MusicBrainz and ListenBrainz,CC0 core fields and listen counts
+track_listening_totals.csv,listen_source_url,Listen source url as collected or calculated for this table.,str,0,MusicBrainz and ListenBrainz,CC0 core fields and listen counts
+track_listening_totals.csv,artist_track_rank,Artist track rank as collected or calculated for this table.,float64,870,MusicBrainz and ListenBrainz,CC0 core fields and listen counts
+historical_listening.csv,artist,Artist as collected or calculated for this table.,str,0,Verified ListenBrainz incremental archive samples,CC0
+historical_listening.csv,artist_mbid,Canonical or cross-referenced MusicBrainz artist UUID.,str,0,Verified ListenBrainz incremental archive samples,CC0
+historical_listening.csv,date,Date as collected or calculated for this table.,str,0,Verified ListenBrainz incremental archive samples,CC0
+historical_listening.csv,recording_mbid,"MusicBrainz recording UUID, blank when absent from the historical submission.",str,5392,Verified ListenBrainz incremental archive samples,CC0
+historical_listening.csv,submitted_track_title,Submitted track title as collected or calculated for this table.,str,0,Verified ListenBrainz incremental archive samples,CC0
+historical_listening.csv,listens,Submitted ListenBrainz play events under the stated scope.,int64,0,Verified ListenBrainz incremental archive samples,CC0
+historical_listening.csv,unique_listeners,Distinct ListenBrainz users within this row's scope. Counts cannot be added across rows.,int64,0,Verified ListenBrainz incremental archive samples,CC0
+historical_listening.csv,scope,Scope as collected or calculated for this table.,str,0,Verified ListenBrainz incremental archive samples,CC0
+historical_listening.csv,source_url,Source endpoint or public record supporting the row.,str,0,Verified ListenBrainz incremental archive samples,CC0
+monthly_artist_performance.csv,artist,Artist as collected or calculated for this table.,str,0,Verified ListenBrainz incremental archive samples,CC0
+monthly_artist_performance.csv,artist_mbid,Canonical or cross-referenced MusicBrainz artist UUID.,str,0,Verified ListenBrainz incremental archive samples,CC0
+monthly_artist_performance.csv,month,Month as collected or calculated for this table.,str,0,Verified ListenBrainz incremental archive samples,CC0
+monthly_artist_performance.csv,listens,Submitted ListenBrainz play events under the stated scope.,int64,0,Verified ListenBrainz incremental archive samples,CC0
+monthly_artist_performance.csv,unique_listeners,Distinct ListenBrainz users within this row's scope. Counts cannot be added across rows.,int64,0,Verified ListenBrainz incremental archive samples,CC0
+monthly_artist_performance.csv,scope,Scope as collected or calculated for this table.,str,0,Verified ListenBrainz incremental archive samples,CC0
+monthly_artist_performance.csv,source_url,Source endpoint or public record supporting the row.,str,0,Verified ListenBrainz incremental archive samples,CC0
+artist_catalogue.csv,artist,Artist as collected or calculated for this table.,str,0,MusicBrainz,CC0 core fields
+artist_catalogue.csv,artist_mbid,Canonical or cross-referenced MusicBrainz artist UUID.,str,0,MusicBrainz,CC0 core fields
+artist_catalogue.csv,recording_mbid,"MusicBrainz recording UUID, blank when absent from the historical submission.",str,0,MusicBrainz,CC0 core fields
+artist_catalogue.csv,title,Title as collected or calculated for this table.,str,0,MusicBrainz,CC0 core fields
+artist_catalogue.csv,first_release_date,Earliest release date supplied by MusicBrainz. Year-only dates are retained.,str,75,MusicBrainz,CC0 core fields
+artist_catalogue.csv,credit,Credit as collected or calculated for this table.,str,0,MusicBrainz,CC0 core fields
+artist_catalogue.csv,credit_mbids,Credit mbids as collected or calculated for this table.,str,0,MusicBrainz,CC0 core fields
+artist_catalogue.csv,source_url,Source endpoint or public record supporting the row.,str,0,MusicBrainz,CC0 core fields
+artist_releases.csv,artist,Artist as collected or calculated for this table.,str,0,MusicBrainz,CC0 core fields
+artist_releases.csv,artist_mbid,Canonical or cross-referenced MusicBrainz artist UUID.,str,0,MusicBrainz,CC0 core fields
+artist_releases.csv,release_mbid,Release mbid as collected or calculated for this table.,str,0,MusicBrainz,CC0 core fields
+artist_releases.csv,title,Title as collected or calculated for this table.,str,0,MusicBrainz,CC0 core fields
+artist_releases.csv,release_date,Release date as collected or calculated for this table.,str,8,MusicBrainz,CC0 core fields
+artist_releases.csv,release_market,Release market as collected or calculated for this table.,str,308,MusicBrainz,CC0 core fields
+artist_releases.csv,release_type,Release type as collected or calculated for this table.,str,5,MusicBrainz,CC0 core fields
+artist_releases.csv,label,Label as collected or calculated for this table.,str,162,MusicBrainz,CC0 core fields
+artist_releases.csv,label_mbid,Label mbid as collected or calculated for this table.,str,162,MusicBrainz,CC0 core fields
+artist_releases.csv,source_url,Source endpoint or public record supporting the row.,str,0,MusicBrainz,CC0 core fields
+artist_collaborations.csv,artist,Artist as collected or calculated for this table.,str,0,MusicBrainz,CC0 core artist credits
+artist_collaborations.csv,artist_mbid,Canonical or cross-referenced MusicBrainz artist UUID.,str,0,MusicBrainz,CC0 core artist credits
+artist_collaborations.csv,recording_mbid,"MusicBrainz recording UUID, blank when absent from the historical submission.",str,0,MusicBrainz,CC0 core artist credits
+artist_collaborations.csv,title,Title as collected or calculated for this table.,str,0,MusicBrainz,CC0 core artist credits
+artist_collaborations.csv,first_release_date,Earliest release date supplied by MusicBrainz. Year-only dates are retained.,str,33,MusicBrainz,CC0 core artist credits
+artist_collaborations.csv,credit,Credit as collected or calculated for this table.,str,0,MusicBrainz,CC0 core artist credits
+artist_collaborations.csv,credit_mbids,Credit mbids as collected or calculated for this table.,str,0,MusicBrainz,CC0 core artist credits
+artist_collaborations.csv,source_url,Source endpoint or public record supporting the row.,str,0,MusicBrainz,CC0 core artist credits
+international_events.csv,artist,Artist as collected or calculated for this table.,str,0,MusicBrainz,CC0 core event and place fields
+international_events.csv,artist_mbid,Canonical or cross-referenced MusicBrainz artist UUID.,str,0,MusicBrainz,CC0 core event and place fields
+international_events.csv,event_mbid,Event mbid as collected or calculated for this table.,str,0,MusicBrainz,CC0 core event and place fields
+international_events.csv,event,Event as collected or calculated for this table.,str,0,MusicBrainz,CC0 core event and place fields
+international_events.csv,event_type,Event type as collected or calculated for this table.,str,2,MusicBrainz,CC0 core event and place fields
+international_events.csv,date,Date as collected or calculated for this table.,str,0,MusicBrainz,CC0 core event and place fields
+international_events.csv,cancelled,Cancelled as collected or calculated for this table.,bool,0,MusicBrainz,CC0 core event and place fields
+international_events.csv,venue,Venue as collected or calculated for this table.,str,2,MusicBrainz,CC0 core event and place fields
+international_events.csv,city_or_area,City or area as collected or calculated for this table.,str,1,MusicBrainz,CC0 core event and place fields
+international_events.csv,area_mbid,Area mbid as collected or calculated for this table.,str,1,MusicBrainz,CC0 core event and place fields
+international_events.csv,country_codes,ISO codes explicitly established for the event area. Blank means unresolved.,str,0,MusicBrainz,CC0 core event and place fields
+international_events.csv,source_url,Source endpoint or public record supporting the row.,str,0,MusicBrainz,CC0 core event and place fields
+international_events.csv,country_resolution_source,Country resolution source as collected or calculated for this table.,str,0,MusicBrainz,CC0 core event and place fields
+market_event_counts.csv,country_iso2,Country iso2 as collected or calculated for this table.,str,0,MusicBrainz,"Derived from CC0 event, area and relationship fields"
+market_event_counts.csv,recorded_events,Recorded events as collected or calculated for this table.,int64,0,MusicBrainz,"Derived from CC0 event, area and relationship fields"
+market_event_counts.csv,cohort_artists,Cohort artists as collected or calculated for this table.,int64,0,MusicBrainz,"Derived from CC0 event, area and relationship fields"
+market_event_counts.csv,scope,Scope as collected or calculated for this table.,str,0,MusicBrainz,"Derived from CC0 event, area and relationship fields"
+daily_artist_performance.csv,artist,Artist as collected or calculated for this table.,str,0,ListenBrainz sampled archives,CC0
+daily_artist_performance.csv,artist_mbid,Canonical or cross-referenced MusicBrainz artist UUID.,str,0,ListenBrainz sampled archives,CC0
+daily_artist_performance.csv,period,Period as collected or calculated for this table.,str,0,ListenBrainz sampled archives,CC0
+daily_artist_performance.csv,listens,Submitted ListenBrainz play events under the stated scope.,int64,0,ListenBrainz sampled archives,CC0
+daily_artist_performance.csv,unique_listeners,Distinct ListenBrainz users within this row's scope. Counts cannot be added across rows.,int64,0,ListenBrainz sampled archives,CC0
+daily_artist_performance.csv,scope,Scope as collected or calculated for this table.,str,0,ListenBrainz sampled archives,CC0
+daily_artist_performance.csv,source_url,Source endpoint or public record supporting the row.,str,0,ListenBrainz sampled archives,CC0
+annual_artist_performance.csv,artist,Artist as collected or calculated for this table.,str,0,ListenBrainz sampled archives,CC0
+annual_artist_performance.csv,artist_mbid,Canonical or cross-referenced MusicBrainz artist UUID.,str,0,ListenBrainz sampled archives,CC0
+annual_artist_performance.csv,period,Period as collected or calculated for this table.,int64,0,ListenBrainz sampled archives,CC0
+annual_artist_performance.csv,listens,Submitted ListenBrainz play events under the stated scope.,int64,0,ListenBrainz sampled archives,CC0
+annual_artist_performance.csv,unique_listeners,Distinct ListenBrainz users within this row's scope. Counts cannot be added across rows.,int64,0,ListenBrainz sampled archives,CC0
+annual_artist_performance.csv,scope,Scope as collected or calculated for this table.,str,0,ListenBrainz sampled archives,CC0
+annual_artist_performance.csv,source_url,Source endpoint or public record supporting the row.,str,0,ListenBrainz sampled archives,CC0
+history_export_coverage.csv,source_url,Source endpoint or public record supporting the row.,str,0,MetaBrainz incremental archives,CC0 source data
+history_export_coverage.csv,scanned_rows,Scanned rows as collected or calculated for this table.,int64,0,MetaBrainz incremental archives,CC0 source data
+history_export_coverage.csv,matched_rows,Matched rows as collected or calculated for this table.,int64,0,MetaBrainz incremental archives,CC0 source data
+history_export_coverage.csv,archive_listen_start,Archive listen start as collected or calculated for this table.,str,0,MetaBrainz incremental archives,CC0 source data
+history_export_coverage.csv,archive_listen_end,Archive listen end as collected or calculated for this table.,str,0,MetaBrainz incremental archives,CC0 source data
+history_export_coverage.csv,cohort_start,Cohort start as collected or calculated for this table.,str,0,MetaBrainz incremental archives,CC0 source data
+history_export_coverage.csv,cohort_end,Cohort end as collected or calculated for this table.,str,0,MetaBrainz incremental archives,CC0 source data
+history_export_coverage.csv,cohort_distinct_dates,Cohort distinct dates as collected or calculated for this table.,int64,0,MetaBrainz incremental archives,CC0 source data
+history_export_coverage.csv,coverage,Coverage as collected or calculated for this table.,str,0,MetaBrainz incremental archives,CC0 source data
+history_export_coverage.csv,sha256,Sha256 as collected or calculated for this table.,str,0,MetaBrainz incremental archives,CC0 source data
+history_export_coverage.csv,archive_date,Archive date as collected or calculated for this table.,str,0,MetaBrainz incremental archives,CC0 source data
+pagination_coverage.csv,artist,Artist as collected or calculated for this table.,str,0,MusicBrainz browse endpoints,CC0 core metadata
+pagination_coverage.csv,recording_count_api,Recording count api as collected or calculated for this table.,int64,0,MusicBrainz browse endpoints,CC0 core metadata
+pagination_coverage.csv,recording_rows_retrieved,Recording rows retrieved as collected or calculated for this table.,int64,0,MusicBrainz browse endpoints,CC0 core metadata
+pagination_coverage.csv,release_count_api,Release count api as collected or calculated for this table.,int64,0,MusicBrainz browse endpoints,CC0 core metadata
+pagination_coverage.csv,releases_retrieved,Releases retrieved as collected or calculated for this table.,int64,0,MusicBrainz browse endpoints,CC0 core metadata
+pagination_coverage.csv,event_count_api,Event count api as collected or calculated for this table.,int64,0,MusicBrainz browse endpoints,CC0 core metadata
+pagination_coverage.csv,events_retrieved,Events retrieved as collected or calculated for this table.,int64,0,MusicBrainz browse endpoints,CC0 core metadata
+track_sample_consistency.csv,artist,Artist as collected or calculated for this table.,str,0,ListenBrainz sampled archives,CC0
+track_sample_consistency.csv,recording_mbid,"MusicBrainz recording UUID, blank when absent from the historical submission.",str,0,ListenBrainz sampled archives,CC0
+track_sample_consistency.csv,sampled_listens,Sampled listens as collected or calculated for this table.,int64,0,ListenBrainz sampled archives,CC0
+track_sample_consistency.csv,dates_observed,Dates observed as collected or calculated for this table.,int64,0,ListenBrainz sampled archives,CC0
+track_sample_consistency.csv,first_observed,First observed as collected or calculated for this table.,str,0,ListenBrainz sampled archives,CC0
+track_sample_consistency.csv,last_observed,Last observed as collected or calculated for this table.,str,0,ListenBrainz sampled archives,CC0
+track_sample_consistency.csv,scope,Scope as collected or calculated for this table.,str,0,ListenBrainz sampled archives,CC0
+reported_event_evidence.csv,artist,Artist as collected or calculated for this table.,str,0,"Venues, festival programmes and press reports",Individually attributed facts in original wording
+reported_event_evidence.csv,event,Event as collected or calculated for this table.,str,0,"Venues, festival programmes and press reports",Individually attributed facts in original wording
+reported_event_evidence.csv,date,Date as collected or calculated for this table.,str,0,"Venues, festival programmes and press reports",Individually attributed facts in original wording
+reported_event_evidence.csv,city,City as collected or calculated for this table.,str,0,"Venues, festival programmes and press reports",Individually attributed facts in original wording
+reported_event_evidence.csv,country_iso2,Country iso2 as collected or calculated for this table.,str,0,"Venues, festival programmes and press reports",Individually attributed facts in original wording
+reported_event_evidence.csv,status,Status as collected or calculated for this table.,str,0,"Venues, festival programmes and press reports",Individually attributed facts in original wording
+reported_event_evidence.csv,publisher,Publisher as collected or calculated for this table.,str,0,"Venues, festival programmes and press reports",Individually attributed facts in original wording
+reported_event_evidence.csv,source_url,Source endpoint or public record supporting the row.,str,0,"Venues, festival programmes and press reports",Individually attributed facts in original wording
+reported_event_evidence.csv,date_end,Date end as collected or calculated for this table.,str,0,"Venues, festival programmes and press reports",Individually attributed facts in original wording
+reported_event_evidence.csv,date_scope,Date scope as collected or calculated for this table.,str,0,"Venues, festival programmes and press reports",Individually attributed facts in original wording
+industry_gross_output.csv,year,Year as collected or calculated for this table.,int64,0,U.S. Bureau of Economic Analysis,U.S. federal government statistics
+industry_gross_output.csv,series,Series as collected or calculated for this table.,str,0,U.S. Bureau of Economic Analysis,U.S. federal government statistics
+industry_gross_output.csv,value,Value as collected or calculated for this table.,int64,0,U.S. Bureau of Economic Analysis,U.S. federal government statistics
+industry_gross_output.csv,unit,Unit as collected or calculated for this table.,str,0,U.S. Bureau of Economic Analysis,U.S. federal government statistics
+industry_gross_output.csv,publisher,Publisher as collected or calculated for this table.,str,0,U.S. Bureau of Economic Analysis,U.S. federal government statistics
+industry_gross_output.csv,source_url,Source endpoint or public record supporting the row.,str,0,U.S. Bureau of Economic Analysis,U.S. federal government statistics
+industry_revenue.csv,year,Year as collected or calculated for this table.,int64,0,RIAA year-end 2025,Two attributed figures; source report has no verified open licence
+industry_revenue.csv,series,Series as collected or calculated for this table.,str,0,RIAA year-end 2025,Two attributed figures; source report has no verified open licence
+industry_revenue.csv,value,Value as collected or calculated for this table.,float64,0,RIAA year-end 2025,Two attributed figures; source report has no verified open licence
+industry_revenue.csv,unit,Unit as collected or calculated for this table.,str,0,RIAA year-end 2025,Two attributed figures; source report has no verified open licence
+industry_revenue.csv,publisher,Publisher as collected or calculated for this table.,str,0,RIAA year-end 2025,Two attributed figures; source report has no verified open licence
+industry_revenue.csv,source_url,Source endpoint or public record supporting the row.,str,0,RIAA year-end 2025,Two attributed figures; source report has no verified open licence
+collection_coverage.csv,artist,Artist as collected or calculated for this table.,str,0,MusicBrainz Phase 1 checkpoint,CC0 core data
+collection_coverage.csv,catalogue_count,Catalogue count as collected or calculated for this table.,float64,8,MusicBrainz Phase 1 checkpoint,CC0 core data
+collection_coverage.csv,events_count,Events count as collected or calculated for this table.,float64,5,MusicBrainz Phase 1 checkpoint,CC0 core data
+collection_coverage.csv,status,Status as collected or calculated for this table.,str,0,MusicBrainz Phase 1 checkpoint,CC0 core data
+world_bank_regions.csv,economy_iso3,Economy iso3 as collected or calculated for this table.,str,0,World Bank economy metadata,CC BY 4.0 with World Bank additional and source-specific terms
+world_bank_regions.csv,economy_iso2,Economy iso2 as collected or calculated for this table.,str,1,World Bank economy metadata,CC BY 4.0 with World Bank additional and source-specific terms
+world_bank_regions.csv,economy,Economy as collected or calculated for this table.,str,0,World Bank economy metadata,CC BY 4.0 with World Bank additional and source-specific terms
+world_bank_regions.csv,region,Region as collected or calculated for this table.,str,0,World Bank economy metadata,CC BY 4.0 with World Bank additional and source-specific terms
+world_bank_regions.csv,source_url,Source endpoint or public record supporting the row.,str,0,World Bank economy metadata,CC BY 4.0 with World Bank additional and source-specific terms
+country_market_indicators.csv,economy,Economy as collected or calculated for this table.,str,0,World Bank WDI,CC BY 4.0 with World Bank additional and source-specific terms
+country_market_indicators.csv,economy_iso3,Economy iso3 as collected or calculated for this table.,str,0,World Bank WDI,CC BY 4.0 with World Bank additional and source-specific terms
+country_market_indicators.csv,year,Year as collected or calculated for this table.,int64,0,World Bank WDI,CC BY 4.0 with World Bank additional and source-specific terms
+country_market_indicators.csv,indicator,Indicator as collected or calculated for this table.,str,0,World Bank WDI,CC BY 4.0 with World Bank additional and source-specific terms
+country_market_indicators.csv,unit,Unit as collected or calculated for this table.,str,0,World Bank WDI,CC BY 4.0 with World Bank additional and source-specific terms
+country_market_indicators.csv,value,Value as collected or calculated for this table.,float64,290,World Bank WDI,CC BY 4.0 with World Bank additional and source-specific terms
+country_market_indicators.csv,source_url,Source endpoint or public record supporting the row.,str,0,World Bank WDI,CC BY 4.0 with World Bank additional and source-specific terms
+artist_pageviews.csv,artist,Artist as collected or calculated for this table.,str,0,Wikimedia Foundation Analytics API,CC0
+artist_pageviews.csv,project,"Wikipedia language edition, not a listener country.",str,0,Wikimedia Foundation Analytics API,CC0
+artist_pageviews.csv,article,Article as collected or calculated for this table.,str,0,Wikimedia Foundation Analytics API,CC0
+artist_pageviews.csv,date,Date as collected or calculated for this table.,str,0,Wikimedia Foundation Analytics API,CC0
+artist_pageviews.csv,views,"Article page requests classified as user traffic by Wikimedia, not unique readers.",int64,0,Wikimedia Foundation Analytics API,CC0
+artist_pageviews.csv,granularity,Granularity as collected or calculated for this table.,str,0,Wikimedia Foundation Analytics API,CC0
+artist_pageviews.csv,source_url,Source endpoint or public record supporting the row.,str,0,Wikimedia Foundation Analytics API,CC0
+artist_pageviews.csv,observed_days,Daily responses summed in the month. A blank value is normal for daily rows.,float64,147854,Wikimedia Foundation Analytics API,CC0
+commercial_evidence.csv,artist,Artist as collected or calculated for this table.,str,0,"Venues, festival programmes, labels, publishers, brands and press reports",Individually attributed public facts in original wording
+commercial_evidence.csv,category,Category as collected or calculated for this table.,str,0,"Venues, festival programmes, labels, publishers, brands and press reports",Individually attributed public facts in original wording
+commercial_evidence.csv,date,Date as collected or calculated for this table.,str,4,"Venues, festival programmes, labels, publishers, brands and press reports",Individually attributed public facts in original wording
+commercial_evidence.csv,fact,Fact as collected or calculated for this table.,str,0,"Venues, festival programmes, labels, publishers, brands and press reports",Individually attributed public facts in original wording
+commercial_evidence.csv,publisher,Publisher as collected or calculated for this table.,str,0,"Venues, festival programmes, labels, publishers, brands and press reports",Individually attributed public facts in original wording
+commercial_evidence.csv,source_url,Source endpoint or public record supporting the row.,str,0,"Venues, festival programmes, labels, publishers, brands and press reports",Individually attributed public facts in original wording
+licensed_image_inventory.csv,asset,Asset as collected or calculated for this table.,str,0,Wikimedia Commons and Pexels,File-level terms recorded per row
+licensed_image_inventory.csv,subject,Subject as collected or calculated for this table.,str,0,Wikimedia Commons and Pexels,File-level terms recorded per row
+licensed_image_inventory.csv,creator,Creator as collected or calculated for this table.,str,0,Wikimedia Commons and Pexels,File-level terms recorded per row
+licensed_image_inventory.csv,source_url,Source endpoint or public record supporting the row.,str,0,Wikimedia Commons and Pexels,File-level terms recorded per row
+licensed_image_inventory.csv,licence,Licence as collected or calculated for this table.,str,0,Wikimedia Commons and Pexels,File-level terms recorded per row
+licensed_image_inventory.csv,licence_url,Licence url as collected or calculated for this table.,str,0,Wikimedia Commons and Pexels,File-level terms recorded per row
+popularity_comparison.csv,artist,Artist as collected or calculated for this table.,str,0,ListenBrainz and Wikimedia,CC0 derived from source counts
+popularity_comparison.csv,artist_mbid,Canonical or cross-referenced MusicBrainz artist UUID.,str,0,ListenBrainz and Wikimedia,CC0 derived from source counts
+popularity_comparison.csv,listens,Submitted ListenBrainz play events under the stated scope.,int64,0,ListenBrainz and Wikimedia,CC0 derived from source counts
+popularity_comparison.csv,unique_listeners,Distinct ListenBrainz users within this row's scope. Counts cannot be added across rows.,int64,0,ListenBrainz and Wikimedia,CC0 derived from source counts
+popularity_comparison.csv,scope,Scope as collected or calculated for this table.,str,0,ListenBrainz and Wikimedia,CC0 derived from source counts
+popularity_comparison.csv,retrieved_date,Retrieved date as collected or calculated for this table.,str,0,ListenBrainz and Wikimedia,CC0 derived from source counts
+popularity_comparison.csv,source_url,Source endpoint or public record supporting the row.,str,0,ListenBrainz and Wikimedia,CC0 derived from source counts
+popularity_comparison.csv,cohort_rank,Cohort rank as collected or calculated for this table.,int64,0,ListenBrainz and Wikimedia,CC0 derived from source counts
+popularity_comparison.csv,en_views_2024,En views 2024 as collected or calculated for this table.,int64,0,ListenBrainz and Wikimedia,CC0 derived from source counts
+popularity_comparison.csv,en_views_2025,En views 2025 as collected or calculated for this table.,int64,0,ListenBrainz and Wikimedia,CC0 derived from source counts
+popularity_comparison.csv,cohort_share,Share of summed artist-attributed listens for artists with returned counts. Shared credits can overlap.,float64,0,ListenBrainz and Wikimedia,CC0 derived from source counts
+popularity_comparison.csv,year_growth_pct,Percent change in English Wikipedia views from 2024 to 2025.,float64,0,ListenBrainz and Wikimedia,CC0 derived from source counts
+popularity_comparison.csv,pageview_rank_2025,Pageview rank 2025 as collected or calculated for this table.,int64,0,ListenBrainz and Wikimedia,CC0 derived from source counts
